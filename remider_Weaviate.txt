@@ -1,0 +1,449 @@
+pip install python-dotenv
+pip install weaviate-client
+
+weaviate-client pandas requests tqdm
+
+pip install boto3 pypdf nltk spacy 
+
+python -m spacy download en_core_web_trf
+# python -m spacy download en_core_web_sm
+
+To use cohere embedding models 
+pip install cohere
+pip install uvicorn==0.35.0 fastapi==0.116.1
+Your Weaviate client library version is: 4.18.1.
+{
+  "grpcMaxMessageSize": 104858000,
+  "hostname": "http://[::]:8080",
+  "modules": {
+    "generative-anthropic": {
+      "documentationHref": "https://docs.anthropic.com/en/api/getting-started",
+      "name": "Generative Search - Anthropic"
+    },
+    "generative-anyscale": {
+      "documentationHref": "https://docs.anyscale.com/endpoints/overview",
+      "name": "Generative Search - Anyscale"
+    },
+    "generative-aws": {
+      "documentationHref": "https://docs.aws.amazon.com/bedrock/latest/APIReference/welcome.html",
+      "name": "Generative Search - AWS"
+    },
+    "generative-cohere": {
+      "documentationHref": "https://docs.cohere.com/reference/chat",
+      "name": "Generative Search - Cohere"
+    },
+    "generative-contextualai": {
+      "documentationHref": "https://docs.contextual.ai/api-reference/generate/generate",
+      "name": "Generative Search - Contextual AI"
+    },
+    "generative-databricks": {
+      "documentationHref": "https://docs.databricks.com/en/machine-learning/foundation-models/api-reference.html#completion-task",
+      "name": "Generative Search - Databricks"
+    },
+    "generative-friendliai": {
+      "documentationHref": "https://docs.friendli.ai/openapi/create-chat-completions",
+      "name": "Generative Search - FriendliAI"
+    },
+    "generative-google": {
+      "documentationHref": "https://cloud.google.com/vertex-ai/docs/generative-ai/chat/test-chat-prompts",
+      "name": "Generative Search - Google"
+    },
+    "generative-mistral": {
+      "documentationHref": "https://docs.mistral.ai/api/",
+      "name": "Generative Search - Mistral"
+    },
+    "generative-nvidia": {
+      "documentationHref": "https://docs.api.nvidia.com/nim/reference/llm-apis",
+      "name": "Generative Search - NVIDIA"
+    },
+    "generative-octoai": {
+      "documentationHref": "https://octo.ai/docs/text-gen-solution/getting-started",
+      "name": "Generative Search - OctoAI (deprecated)"
+    },
+    "generative-ollama": {
+      "documentationHref": "https://github.com/ollama/ollama/blob/main/docs/api.md#generate-a-completion",
+      "name": "Generative Search - Ollama"
+    },
+    "generative-openai": {
+      "documentationHref": "https://platform.openai.com/docs/api-reference/completions",
+      "name": "Generative Search - OpenAI"
+    },
+    "generative-xai": {
+      "documentationHref": "https://docs.x.ai/docs/overview",
+      "name": "Generative Search - xAI"
+    },
+    "multi2multivec-jinaai": {
+      "documentationHref": "https://jina.ai/embeddings/",
+      "name": "JinaAI CLIP Multivec Module"
+    },
+    "multi2vec-aws": {
+      "documentationHref": "https://docs.aws.amazon.com/decision-guides/latest/bedrock-or-sagemaker/bedrock-or-sagemaker.html?icmpid=docs_homepage_featuredsvcs",  
+      "name": "AWS CLIP Module"
+    },
+    "multi2vec-cohere": {
+      "documentationHref": "https://docs.cohere.ai/embedding-wiki/",
+      "name": "Cohere Module"
+    },
+    "multi2vec-google": {
+      "documentationHref": "https://cloud.google.com/vertex-ai/generative-ai/docs/embeddings/get-multimodal-embeddings",
+      "name": "Google Multimodal Module"
+    },
+    "multi2vec-jinaai": {
+      "documentationHref": "https://jina.ai/embeddings/",
+      "name": "JinaAI CLIP Module"
+    },
+    "multi2vec-nvidia": {
+      "documentationHref": "https://docs.api.nvidia.com/nim/reference/retrieval-apis",
+      "name": "NVIDIA CLIP Module"
+    },
+    "multi2vec-voyageai": {
+      "documentationHref": "https://docs.voyageai.com/docs/multimodal-embeddings",
+      "name": "VoyageAI Multi Modal Module"
+    },
+    "qna-openai": {
+      "documentationHref": "https://platform.openai.com/docs/api-reference/completions",
+      "name": "OpenAI Question & Answering Module"
+    },
+    "ref2vec-centroid": {},
+    "reranker-cohere": {
+      "documentationHref": "https://txt.cohere.com/rerank/",
+      "name": "Reranker - Cohere"
+    },
+    "reranker-contextualai": {
+      "documentationHref": "https://docs.contextual.ai/api-reference/rerank/rerank",
+      "name": "Reranker - Contextual AI"
+    },
+    "reranker-jinaai": {
+      "documentationHref": "https://jina.ai/reranker",
+      "name": "Reranker - Jinaai"
+    },
+    "reranker-nvidia": {
+      "documentationHref": "https://docs.api.nvidia.com/nim/reference/retrieval-apis",
+      "name": "Reranker - NVIDIA"
+    },
+    "reranker-voyageai": {
+      "documentationHref": "https://docs.voyageai.com/reference/reranker-api",
+      "name": "Reranker - VoyageAI"
+    },
+    "text2multivec-jinaai": {
+      "documentationHref": "https://jina.ai/embeddings/",
+      "name": "JinaAI Multivec Module"
+    },
+    "text2vec-aws": {
+      "documentationHref": "https://docs.aws.amazon.com/bedrock/latest/userguide/titan-embedding-models.html",
+      "name": "AWS Module"
+    },
+    "text2vec-cohere": {
+      "documentationHref": "https://docs.cohere.ai/embedding-wiki/",
+      "name": "Cohere Module"
+    },
+    "text2vec-databricks": {
+      "documentationHref": "https://docs.databricks.com/en/machine-learning/foundation-models/api-reference.html#embedding-task",
+      "name": "Databricks Foundation Models Module - Embeddings"
+    },
+    "text2vec-google": {
+      "documentationHref": "https://cloud.google.com/vertex-ai/docs/generative-ai/embeddings/get-text-embeddings",
+      "name": "Google Module"
+    },
+    "text2vec-huggingface": {
+      "documentationHref": "https://huggingface.co/docs/api-inference/detailed_parameters#feature-extraction-task",
+      "name": "Hugging Face Module"
+    },
+    "text2vec-jinaai": {
+      "documentationHref": "https://jina.ai/embeddings/",
+      "name": "JinaAI Module"
+    },
+    "text2vec-mistral": {
+      "documentationHref": "https://docs.mistral.ai/api/#operation/createEmbedding",
+      "name": "Mistral Module"
+    },
+    "text2vec-morph": {
+      "documentationHref": "https://docs.morphllm.com/api-reference/endpoint/embedding",
+      "name": "Morph Module"
+    },
+    "text2vec-nvidia": {
+      "documentationHref": "https://docs.api.nvidia.com/nim/reference/retrieval-apis",
+      "name": "NVIDIA Module"
+    },
+    "text2vec-octoai": {
+      "documentationHref": "https://octo.ai/docs/text-gen-solution/getting-started",
+      "name": "OctoAI Module (deprecated)"
+    },
+    "text2vec-ollama": {
+      "documentationHref": "https://github.com/ollama/ollama/blob/main/docs/api.md#generate-embeddings",
+      "name": "Ollama Module"
+    },
+    "text2vec-openai": {
+      "documentationHref": "https://platform.openai.com/docs/guides/embeddings/what-are-embeddings",
+      "name": "OpenAI Module"
+    },
+    "text2vec-voyageai": {
+      "documentationHref": "https://docs.voyageai.com/docs/embeddings",
+      "name": "VoyageAI Module"
+    },
+    "text2vec-weaviate": {
+      "documentationHref": "https://api.embedding.weaviate.io",
+      "name": "Weaviate Embedding Module"
+    }
+  },
+  "version": "1.34.0"
+}
+
+
+Today explore some basic flow of weaviate cloud database like how to make weaviate client connection, collection with datatypes, embedding data with simple json file format, search function
+Analyze some advanced level tribunal chunks creation keyword, labels, meta data
+
+Today make some functions to extract entity values for chunks from pdf file,
+Make a connection, ingest script to extract pdf from AWS S3 and make chunks of the pdf into weaviate cloud collection
+Note: need different patteren of Judgement document to identify chunks entities
+
+Today i have created connection, ingest script to extract pdf from AWS S3 and make chunks of the extractd pdf into weaviate cloud collection
+Make some functions to extract entity values for chunks from pdf file
+
+
+as per this week, the summery of the g-meet discusion is KT shared of how pdf read from S3, then transfer to watch cloud, split pdf to pages, read each pages into chunks with 12 entities. 
+
+Loaded the RAG index assets (chunks.json and FAISS) and ensured session validity by generating a UUID-based chat_id when missing, while initializing user history safely.
+Preprocessed and normalized each user question, then detected follow-up intent and extracted the relevant judgment number/entity.
+Applied retrieval logic: for follow-ups with prior chunks, combined last context with fresh search results, deduplicated by chunk_id, capped at 100 chunks, and enabled continuity mode; otherwise ran a clean retrieval.
+Filtered retrieved results to judgment-specific chunks and classified the query as Tribunal vs General using chunk availability and extracted numeric scores.
+Constructed the appropriate prompt, generated the model response with retries, saved outputs and updated history to the database, and returned the final answer with chat_id.
+
+Note: As per our enhancement document parlelly i'm worked on to explore basic flow of weaviate cloud, make connection, create clusters, connection and make dataschema for our tribunal files with 20+ entities, initate s3 to read pdf and make different functions to get the entity values from the pdf then make chunks along with sample of 10 s3 file. Analyze integrate make different vectors by using the entites for different simatic search like judgment, dicision. and explore how to integrate multiple model for both embedding and generative ai.
+
+
+Here is the summary of this week’s G-Meet discussion:
+
+KT explained the end-to-end PDF handling, and RAG system responds to user in the existing RAG Tribunal flow: 
+  PDFs are read from S3, transferred to Watch Cloud, split into individual pages, and each page is converted into chunks with 12 entities.
+
+  Reviewed the RAG setup where the index assets (chunks.json and FAISS) are loaded, and session handling ensures a valid chat_id (UUID generated if missing) along with proper user history initialization.
+
+  The user question is cleaned and normalized, then the system checks whether it is a follow-up and extracts the related judgment number/entity.
+
+  Retrieval follows two paths: for follow-ups, previous chunks are merged with fresh search results, duplicates are removed, and chunks are limited to 100; for new queries, only fresh retrieval is done.
+
+  Retrieved chunks are filtered for judgment relevance, the query is classified as Tribunal or General, the correct prompt is built, the model response is generated with retries if needed, saved to the database, and returned with the chat_id.
+
+Note: As per our enhancement document, I worked in parallel on exploring the basic flow of Weaviate Cloud. Below is a brief report of what I completed in this week in my local server:
+
+  Explored the Weaviate Cloud setup, including creating a connection, configuring clusters, and validating client connectivity.
+
+  Designed and created a data schema for our tribunal files with 20+ entities.
+
+  Initiated S3 integration to read PDFs and built separate functions to extract entity values directly from the PDF content.
+
+  Generated chunks using a sample set of 10 files from S3, ensuring entity-based chunking works as expected.
+
+  Analyzed vector creation using different entities to support semantic searches such as judgment-based and decision-based retrieval.
+
+  Explored approaches to integrate multiple models for both embedding and generative AI tasks.
+
+print("Collection name:", collection_name)
+    # If collection already exists, skip creation
+    if client.collections.exists(collection_name):
+        print("ILOATChunk already exists.")
+        return
+
+    client.collections.create(
+        name=collection_name,
+        description="ILOAT tribunal chunks for hybrid search + RAG.",
+
+        # ✅ Auto-embedding on import (OpenAI vectorizer)
+        # For v4.16.4+ use vector_config (not vectorizer_config)
+        # vector_config=Configure.Vectors.text2vec_cohere(model="embed-v4.0"),
+        generative_config=Configure.Generative.cohere(model="command-a-03-2025"),
+
+        properties=[
+            # ---------- Identification ----------
+            Property(name="doc_id", data_type=DataType.TEXT, tokenization=Tokenization.FIELD),
+            Property(name="chunk_id", data_type=DataType.TEXT, tokenization=Tokenization.FIELD),
+            Property(name="case_no", data_type=DataType.TEXT),
+            Property(name="case_title", data_type=DataType.TEXT),
+            Property(name="tribunal", data_type=DataType.TEXT, tokenization=Tokenization.FIELD),
+            Property(name="session", data_type=DataType.TEXT),
+            Property(name="year", data_type=DataType.INT),
+            Property(name="decision_date", data_type=DataType.TEXT),  # keep TEXT since you store "31 January 1994"
+            Property(name="language", data_type=DataType.TEXT, tokenization=Tokenization.FIELD),
+            Property(name="source_s3_uri", data_type=DataType.TEXT),
+
+            # ---------- Parties / Org ----------
+            Property(name="applicant_names", data_type=DataType.TEXT_ARRAY),
+            Property(name="respondent_org", data_type=DataType.TEXT),
+
+            # ---------- Structure ----------
+            Property(name="chunk_type", data_type=DataType.TEXT, tokenization=Tokenization.FIELD),
+            Property(name="para_range", data_type=DataType.TEXT),
+            Property(name="procedural_stage", data_type=DataType.TEXT, tokenization=Tokenization.FIELD),
+
+            # ---------- Legal / Topics ----------
+            Property(name="topics", data_type=DataType.TEXT_ARRAY, tokenization=Tokenization.FIELD),
+            Property(name="remedy_type", data_type=DataType.TEXT_ARRAY, tokenization=Tokenization.FIELD),
+            Property(name="outcome", data_type=DataType.TEXT, tokenization=Tokenization.FIELD),
+            Property(name="precedent_strength", data_type=DataType.TEXT, tokenization=Tokenization.FIELD),
+
+            Property(name="legal_articles_cited", data_type=DataType.TEXT_ARRAY),
+            Property(name="case_citations", data_type=DataType.TEXT_ARRAY),
+
+            # ---------- Search boosts ----------
+            Property(name="decision_keywords", data_type=DataType.TEXT_ARRAY),
+            Property(name="meta_keywords", data_type=DataType.TEXT_ARRAY),
+
+            # ---------- Entities ----------
+            Property(name="entities_persons", data_type=DataType.TEXT_ARRAY),
+            Property(name="entities_orgs", data_type=DataType.TEXT_ARRAY),
+            Property(name="entities_places", data_type=DataType.TEXT_ARRAY),
+
+            # ---------- Core text (vectorized) ----------
+            Property(name="chunk_text", data_type=DataType.TEXT),
+
+            # ---------- Maintenance ----------
+            Property(name="embedding_model", data_type=DataType.TEXT, tokenization=Tokenization.FIELD),
+            Property(name="vector_version", data_type=DataType.TEXT, tokenization=Tokenization.FIELD),
+            Property(name="chunk_hash", data_type=DataType.TEXT, tokenization=Tokenization.FIELD),
+            Property(name="review_status", data_type=DataType.TEXT, tokenization=Tokenization.FIELD),
+            Property(name="created_at", data_type=DataType.TEXT),  # you store None now; keep TEXT or DATE later
+        ],
+        vector_config=[
+            # 1️⃣ General semantic understanding
+            Configure.Vectors.text2vec_cohere(
+                name="default_semantic",
+                source_properties=["chunk_text"],
+                model="embed-v4.0",  
+            ),
+
+            # 2️⃣ Legal reasoning vector
+            Configure.Vectors.text2vec_cohere(
+                name="legal_reasoning",
+                source_properties=[
+                    "chunk_text",
+                    "legal_articles_cited",
+                    "topics",
+                    "precedent_strength"
+                ],
+                model="embed-v4.0",  
+            ),
+
+            # 3️⃣ Topic / metadata vector
+            Configure.Vectors.text2vec_cohere(
+                name="metadata_topics",
+                source_properties=[
+                    "topics",
+                    "remedy_type",
+                    "outcome",
+                    "decision_keywords"
+                ],
+                model="embed-v4.0",
+            ),
+        ]
+    )
+
+    i want to scrap the details from the following url 
+    BASE_URL = "https://wwwex.ilo.org/dyn/triblex/triblexmain.detail"
+FULLTEXT_BASE = "https://wwwex.ilo.org/dyn/triblex/"
+
+i need the update my existing entities with the scraped details of 
+def scrape_judgment(judgment_no: str) -> Path:
+    """
+    Scrape a judgment by number from ILO Tribunals and save as JSON.
+
+    Returns:
+        Path to the saved JSON file.
+    """
+    params = {"p_judgment_no": judgment_no}
+    response = requests.get(BASE_URL, headers=HEADERS, params=params)
+    soup = BeautifulSoup(response.text, "html.parser")
+
+    # Title
+    title_tag = soup.find("h1")
+    title = clean(title_tag.get_text()) if title_tag else ""
+
+    # Basic metadata
+    metadata = {}
+    ul = soup.find("ul")
+    if ul:
+        for li in ul.find_all("li"):
+            txt = clean(li.get_text(" ", strip=True))
+            if ":" in txt:
+                key, val = txt.split(":", 1)
+                metadata[key.strip()] = val.strip()
+
+    # Extra metadata
+    extra_metadata = {}
+    for h2 in soup.find_all("h2"):
+        section_title = clean(h2.get_text())
+        if section_title.lower() in ["decision", "summary", "judgment keywords"]:
+            continue
+        if section_title.startswith("Judgment No"):
+            continue
+        p = h2.find_next("p")
+        if p:
+            extra_metadata[section_title] = clean(p.get_text(" ", strip=True))
+
+    # Decision
+    decision = ""
+    decision_h2 = soup.find("h2", string=lambda x: x and x.lower() == "decision")
+    if decision_h2:
+        p = decision_h2.find_next("p")
+        if p:
+            decision = clean(p.get_text())
+
+    # Considerations
+    considerations = []
+    for h2 in soup.find_all("h2"):
+        if not h2.get_text(strip=True).startswith("Consideration"):
+            continue
+
+        cons_title = clean(h2.get_text())
+        extract = ref = keywords = ""
+
+        h3_extract = h2.find_next("h3", string=lambda x: x and "Extract" in x)
+        if h3_extract:
+            p = h3_extract.find_next("p")
+            extract = clean(p.get_text(" ", strip=True)) if p else ""
+
+        h3_ref = h2.find_next("h3", string=lambda x: x and "Reference" in x)
+        if h3_ref:
+            p = h3_ref.find_next("p")
+            ref = clean(p.get_text(" ", strip=True)) if p else ""
+
+        h3_kw = h2.find_next("h3", string=lambda x: x and "Keyword" in x)
+        if h3_kw:
+            p = h3_kw.find_next("p")
+            keywords = clean(p.get_text(" ", strip=True)) if p else ""
+
+        considerations.append({
+            "title": cons_title,
+            "extract": extract,
+            "references": ref,
+            "keywords": keywords
+        })
+
+    # Full judgment text
+    full_judgment_text = ""
+    full_text_link = soup.find("a", href=lambda h: h and "triblexmain.fullText" in h)
+    if full_text_link:
+        relative_url = full_text_link.get("href")
+        fulltext_url = FULLTEXT_BASE + relative_url
+        print("Fetching full judgment text:", fulltext_url)
+
+        full_resp = requests.get(fulltext_url, headers=HEADERS)
+
+        if "application/pdf" in full_resp.headers.get("Content-Type", ""):
+            print("PDF detected — extracting text...")
+            full_judgment_text = extract_full_text_from_pdf(full_resp.content)
+        else:
+            print("HTML detected — scraping...")
+            full_soup = BeautifulSoup(full_resp.text, "html.parser")
+            all_parts = []
+            for tag in full_soup.find_all(["p", "div"]):
+                txt = clean(tag.get_text())
+                if txt:
+                    all_parts.append(txt)
+            full_judgment_text = "\n".join(all_parts)
+from the url. 
+give me the overall entity list with entity explaination
+my scanrio is if a pdf fetch from s3 at the same time same judgement no scraped from the web url and update the 
+
+From a developer's perspective, I have researched and created an entity list to support the chunking process. I need tribunal-level guidance to add or update entities that are more relevant to tribunal workflows.
+I have attached the list of entities document with thier purposes for your reference.
